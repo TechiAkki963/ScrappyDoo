@@ -35,8 +35,8 @@ Before you begin, make sure you have the following installed on your PC:
 
 ### Option A: Using Git
 ```bash
-git clone <your-github-repo-url>
-cd Scraper
+git clone https://github.com/TechiAkki963/ScrappyDoo.git
+cd ScrappyDoo
 ```
 
 ### Option B: Download ZIP
